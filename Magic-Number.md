@@ -1,7 +1,7 @@
 _Networks spec's really..._
 
 
-## under topic “n-back"
+##  topic = “n-back"
 
 * HIGH_WORKLOAD
 * LOW_WORKLOAD
@@ -10,7 +10,8 @@ _Networks spec's really..._
 * AGG (for after calibration, controlled by the controller)
 * SKIP
 
-# topic = “E-4/TEMP” 
+## topic = “E-4/TEMP” 
+
 ```java
     private static final String TOPIC_GSR = "E-4/GSR";
     private static final String TOPIC_HR = "E-4/HR";
@@ -22,6 +23,7 @@ _Networks spec's really..._
 publishData(TOPIC_ACC, timestamp + " " + avgAcc);
 ```
 
-## For a Calibrator,
+## For a Calibrator
 
-isCalibrating, ! isCalibrating, two states
+- isCalibrating
+-  ! isCalibrating
