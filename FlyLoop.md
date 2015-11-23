@@ -9,9 +9,9 @@ public static void main(String[] args) {
 }
 ```
 
-    - Extending AbstractLoop makes life easier
-    - The main currently runs `CSVLoop`, a clear example
-    - Constructor: has option to persist raw data or not
+- Extending AbstractLoop makes life easier
+- The main currently runs `CSVLoop`, a clear example
+- Constructor: has option to persist raw data or not
 
 
 
