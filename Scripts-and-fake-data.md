@@ -4,11 +4,17 @@ You're in luck! Scripts are in python!
 
 ## mqtt messages
 
-There's also an example android app for this, but,
+There's also an example android app for this, but we still have lovely scripts:
+
+### Capturing mqtt messages
 
 * mqtt-test.py (in this repo): captures a specified `topic`
 * Have this script running to monitor the network traffic
  
+### Replacing n-back
+
+* `flyloop/networkscript`
+
 
 ## Fake sensor data
 
