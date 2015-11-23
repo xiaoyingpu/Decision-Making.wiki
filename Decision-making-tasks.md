@@ -12,7 +12,7 @@ Primary and secondary tasks are interleaved in the class `dm_task.util.Trial` (d
 
 ## Configuration
 
-See `dm_task.util.config.properties`:
+See `dm_task.util.config.properties`
 
 
 
@@ -23,9 +23,19 @@ Components:
 - `dm_task.tracker` directory
 - MouseTracker the software
     - Runner.exe
-    - 
+    - `example` folder containing the instructions to MouseTracker (a CSV file)
+
 
 # Secondary task
+
+
+# How MouseTracker talks to the Java code
+
+- via UDP.
+- Need to set up the correct port number at
+    - `dm_task.util.UDPConstants`
+    - `adaptive_matlab_upd.csv` 
+- If in doubt, Wireshark can be used to inspect UDP packet contents. Need WinPcap to capture on localhost.
 
 
 # Trouble-shooting MouseTracker
