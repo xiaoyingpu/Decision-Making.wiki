@@ -57,7 +57,7 @@ Analysis of Variance
 Reporting an F-statistic
      There was a significant effect of [independent va] on [dependent var] ( F = , p < 0.05)
 
-????
+
 
 Post Hoc Comparisons
 
@@ -114,4 +114,3 @@ Method
 - Procedure
 - Design
 
-~ a Java package for anova?
