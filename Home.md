@@ -1,6 +1,6 @@
 # Decision-Making via Wearable Biosensors
 
-## Concepts
+## [[Concepts | reading]]
 
 
 - Decision-making and stress / cognitive resources are limited
