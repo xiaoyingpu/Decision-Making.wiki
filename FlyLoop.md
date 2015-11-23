@@ -29,10 +29,22 @@ public static void main(String[] args) {
 
 ## Filter for data processing
 
+```java
+public Object filterData() {
+        /*
+         Assumes exactly two Pusher's:
+         1. a data pusher
+         2. a state pusher
+         */
+        Object[] pusherData = getData();
+        assert pusherData.length == 2;
+.....
+```
+
 The working filter is `modules.filters.average.SlidingWindowFilter`
 
 - Assumes `float` type data (don't ask me why)
-
+- Either outputs slope or average over a moving window.
 
 
 ## classification
