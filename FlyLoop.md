@@ -51,6 +51,15 @@ public Object filterData() {
 
 ## Learner and Calibrator: classification
 
+- Leaner is connected between Filters and Output
+- Calibrator tells Learner when calibration ends and what the current workload condition is
+- 
+
 ## Output states
+
+Options:
+
+- mute
+- dump to csv file
 
 After calibration, the `Calibrator` pushes classification at the poll rate. There's no need to turn that off (I've tried).
