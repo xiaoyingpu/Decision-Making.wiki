@@ -21,13 +21,14 @@ _Hehman, Eric, Ryan M. Stolier, and Jonathan B. Freeman. "Advanced mouse-trackin
 
 > continuous information about tentative commitments to multiple response alternatives over time
 
-- MouseTracker: Software for studying real-time mental processing using a computer mouse-tracking method
+- title: MouseTracker: Software for studying real-time mental processing using a computer mouse-tracking method
     - ~ eye tracking
-    - abstract 
+    - abstract:
         - discrete sequences rather than as being time dependent and temporally dynamic
+    - Advantages:
+        - a categorization, the recognition of an emotion or spoken word, a lexical or evaluative decision, a social judgment
 
-Pro
-a categorization, the recognition of an emotion or spoken word, a lexical or evaluative decision, a social judgment
+
 _Freeman, Jonathan B., and Nalini Ambady. "MouseTracker: Software for studying real-time mental processing using a computer mouse-tracking method." Behavior Research Methods 42.1 (2010): 226-241._
 
 
