@@ -23,7 +23,7 @@ Components:
 - `dm_task.tracker` directory
 - MouseTracker the software
     - Runner.exe
-    - `example` folder containing the instructions to MouseTracker (a CSV file)
+    - `adaptive_matlab_upd.csv` contains the instructions to MouseTracker (a CSV file)
 
 
 # Secondary task
