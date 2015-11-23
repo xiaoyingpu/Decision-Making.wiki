@@ -19,7 +19,7 @@ public static void main(String[] args) {
 - `POLL_RATE` controls how fast each component `push` and receive the data. Poll rate is a misnomer because it's really the poll period....
 - Sometimes `null` are expected to flow through the data path because of the constant polling; see Filter's implementation for details.
 
-## DataSource for data collection
+## DataSource: data collection
 
 - Under `modules.datasource`
 - See the javadoc for usage of individual classes
@@ -27,7 +27,7 @@ public static void main(String[] args) {
 
 
 
-## Filter for data processing
+## Filter: data processing
 
 The working filter is `modules.filters.average.SlidingWindowFilter`
 
