@@ -2,4 +2,4 @@
 
 [[reading | Reading]]
 
-[[script|script]]
+[[script|scripts]]
