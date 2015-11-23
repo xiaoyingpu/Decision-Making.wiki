@@ -14,13 +14,19 @@ public static void main(String[] args) {
 - Constructor: has option to persist raw data or not
 
 
-
-
-## Little things
+### Little things
 
 - `POLL_RATE` controls how fast each component `push` and receive the data. Poll rate is a misnomer because it's really the poll period....
 
-## data collection
+## Data collection
+
+Implemented __DataSource__:
+
+- Under `modules.datasource`
+- See the javadoc for usage of individual classes
+- Two modes of data collection are possible: reading from a CSV file or receive data from network
+
+
 
 ## data processing
 
