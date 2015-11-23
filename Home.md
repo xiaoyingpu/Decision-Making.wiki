@@ -62,6 +62,13 @@ _Main Idea:_ use physiological data to classify user workload, so as to mitigate
 
 ## Network dependency
 
+```java
+private MqttClient client;
+private final String topic;
+private final int qos = 0;
+private final String broker = "tcp://mqtt.bucknell.edu:1883";
+private final String clientId;
+```
 - `mqtt.bucknell.edu` (134.82.56.50). Maintained by Professor Marchiori. 
 - publish / subscribe at various points 
 
