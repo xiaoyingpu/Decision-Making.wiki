@@ -29,6 +29,9 @@ public static void main(String[] args) {
 
 ## Filter for data processing
 
+The working filter is `modules.filters.average.SlidingWindowFilter`
+
+
 ```java
 public Object filterData() {
         /*
@@ -41,7 +44,6 @@ public Object filterData() {
 .....
 ```
 
-The working filter is `modules.filters.average.SlidingWindowFilter`
 
 - Assumes `float` type data (don't ask me why)
 - Either outputs slope or average over a moving window.
