@@ -9,4 +9,4 @@
 * __Information__
     * [[mqtt topics and states | mqtt-Topics-and-States]]
     * [[IAT stimuli list | IAT]]
-* [[bibliography | Reading]]
+    * [[bibliography | Reading]]
