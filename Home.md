@@ -90,6 +90,3 @@ _Main Idea:_ use physiological data to classify user workload, so as to mitigate
   - stress and other psychology stuff
   - misc: mousetracker, etc.
 - Annotated bibliography dump
-
-
-_Xiaoying Pu 2015_
