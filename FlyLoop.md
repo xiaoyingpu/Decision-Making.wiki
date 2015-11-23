@@ -1,6 +1,11 @@
 FlyLoop is a legacy from a senior design project. It came with a good README already that explains the basics.
 
 
+## Design decisions
+
+- I cleaned up the interface to 
+
+
 ## data collection
 
 ## data processing
