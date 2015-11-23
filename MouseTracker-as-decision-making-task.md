@@ -1,4 +1,7 @@
-_The goal of this article:_ how using MouseTracker can reveal quantitative information about user's choices and tie that into implicit bias.
+_The goal of this article:_ 
+
+
+how using MouseTracker can reveal quantitative information about user's choices and tie that into implicit bias.
 
 
 > Excerpt from MT's website??
