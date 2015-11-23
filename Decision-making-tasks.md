@@ -37,6 +37,9 @@ The controller sends strings to MouseTracker (MT) so that MT will put on the spe
 
 # Secondary task
 
+- is the digit recall
+- high / low workload is defined by the length of the digits
+
 
 # How MouseTracker talks to the Java code
 
