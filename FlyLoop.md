@@ -3,14 +3,24 @@ FlyLoop is a legacy from a senior design project. It came with a good README alr
 
 ## Current design
 
+```java
+public static void main(String[] args) {
+    new CSVLoop(100, false).go();
+}
+```
+
+
 - The loop
-- The main runs `CSVLoop`
+- Extending AbstractLoop makes life easier
+- The main currently runs `CSVLoop`, a clear example
+- Constructor: has option to persist raw data or not
+
 
 
 
 ## Little things
 
-- `POLL_RATE` controls 
+- `POLL_RATE` controls how fast each component `push` and receive the data. Poll rate is a misnomer because it's really the poll period....
 
 ## data collection
 
