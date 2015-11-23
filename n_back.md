@@ -10,7 +10,17 @@ To tweak the durations, number of the trials
 ## Network interface
 
 - `network.client.MQTTNBackClient` is in use
-- protocol
+- under topic `n-back`
+
+### Possible n-back messages:
+
+* HIGH_WORKLOAD
+* LOW_WORKLOAD
+* PAUSE
+* Finished Calibration
+* AGG (for after calibration, controlled by the controller)
+* SKIP (this may not be in use now, see `SlidingWindowFilter`)
+
 
 
 
