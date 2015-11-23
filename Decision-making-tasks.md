@@ -1,3 +1,5 @@
+# The main idea
+
 Primary and secondary tasks are interleaved in the class `dm_task.util.Trial` (don't ask me why it's under util directory). An iteration of a trial looks like this:
 
 1. User sees a digit, long or short
@@ -18,6 +20,15 @@ See `dm_task.util.config.properties`:
 
 Components:
 
-- `dm_task
+- `dm_task.tracker` directory
+- MouseTracker the software
+    - Runner.exe
+    - 
 
 # Secondary task
+
+
+# Trouble-shooting MouseTracker
+
+- What if MouseTracker screamed and died horribly?
+    - Open task manager and kill the process `runner32.exe`
