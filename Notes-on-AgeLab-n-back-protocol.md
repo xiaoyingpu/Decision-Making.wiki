@@ -2,7 +2,6 @@ AgeLab n-back protocol
 
 > The full stimulus item set, training materials and instructions are provided to assist other researchers who are interested in using the task and methodology in other work. In addition, background on the conceptualization and development of the task is presented.
 
-[ ] What’s special about driving????
 
 # Training
 ## Experimental administration / protocol
@@ -33,7 +32,7 @@ even 0-back is significant while driving
 * A brief overview of the experimental procedure
 * IRB???
 * Review and signing of an informed consent form and other associated participation forms
-* A review of eligibility criteria (?)
+* A review of eligibility criteria 
 * Attachment of physiological sensors
 * (Establishing sensor connection / validation?)
 * In-lab introductory n-back training
@@ -43,10 +42,10 @@ even 0-back is significant while driving
 * completion of a pre-experimental questionnaire (TODO [ ] )
 * ???? baseline physiological recording sitting in a comfortable chair in the intake room
 * offering of water and bathroom break
-* Initialize the system somehow?????
+* Initialize the system
 * Calibration
 * Decision-Making task
-* Wrap up (make sure data are there????)
+* Wrap up (make sure data are there is a good start)
 
 ## Appendix: Explanation of the n-back task
 
