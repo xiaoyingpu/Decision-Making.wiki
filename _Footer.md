@@ -1,1 +1,1 @@
-Xiaoying Pu, 2015
+© 2015 Xiaoying Pu All rights reserved
