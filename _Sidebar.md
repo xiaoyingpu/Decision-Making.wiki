@@ -1,4 +1,4 @@
-[[  __Home__ |home]]
+[[ **Home** |home]]
 
 * __Code__
     - [[flyloop | flyloop]]
