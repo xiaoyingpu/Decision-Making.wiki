@@ -55,7 +55,7 @@ public Object filterData() {
 - Calibrator tells Learner when calibration ends and what the current workload condition is
 - Calibrator listens to messages from n-back task to set the calibration state.
 
-__ Possible states for a Calibrator___
+__Possible states for a Calibrator___
 
 - isCalibrating
 -  ! isCalibrating
