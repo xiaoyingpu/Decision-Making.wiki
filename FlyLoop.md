@@ -10,8 +10,8 @@ public static void main(String[] args) {
 ```
 
 - Extending AbstractLoop makes life easier
-- The main currently runs `CSVLoop`, a clear example
-- Constructor: has option to persist raw data or not
+- The main currently runs `CSVLoop`, a clear example for setting things up
+- Constructor: has option to persist raw data
 
 
 ### Little things
@@ -49,7 +49,7 @@ public Object filterData() {
 - Either outputs slope or average over a moving window.
 
 
-## classification
+## Learner and Calibrator: classification
 
 ## Output states
 
