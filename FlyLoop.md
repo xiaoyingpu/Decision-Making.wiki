@@ -54,6 +54,7 @@ public Object filterData() {
 ## Learner and Calibrator: classification
 
 - Leaner is connected between Filters and Output
+- Weka package
 - Calibrator tells Learner when calibration ends and what the current workload condition is
 - Calibrator listens to messages from n-back task to set the calibration state.
 
