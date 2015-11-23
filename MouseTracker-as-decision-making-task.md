@@ -1,4 +1,8 @@
+_The goal of this article:_ how using MouseTracker can reveal quantitative information about user's choices and tie that into implicit bias.
+
+
 > Excerpt from MT's website??
+
 
 By looking at how participants' hand movements settle into one of multiple response alternatives--and how they may be partially pulled toward other alternatives--researchers can get a sense of how a psychological response evolves over time.
 
