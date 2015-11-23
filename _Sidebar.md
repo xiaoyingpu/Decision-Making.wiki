@@ -3,7 +3,7 @@
 __Code__
 
 - [[flyloop | flyloop]]
-- [[n-back|n-back]]
+- [[n-back|n_back]]
 
 [[reading | Reading]]
 
