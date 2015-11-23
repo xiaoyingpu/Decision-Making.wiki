@@ -1,4 +1,3 @@
-# Scripts
 
 
 You're in luck! Scripts are in python!
