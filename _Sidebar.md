@@ -7,6 +7,7 @@
     - [[Scripts-and-fake-data | Scripts-and-fake-data]]
 
 * __Information__
+    * [[cross validation | Weka:-cross-validation]]
     * [[mqtt topics and states | mqtt-Topics-and-States]]
     * [[IAT stimuli list | IAT]]
     * [[n-back protocol | Notes-on-AgeLab-n-back-protocol]]
