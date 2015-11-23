@@ -30,7 +30,7 @@ _Main Idea:_ use physiological data to classify user workload, so as to mitigate
 
 - [bucknell-hci/flyloop](https://gitlab.bucknell.edu/bucknell-hci/flyloop)
   - the physiological computing framework that collects, processes and classfifies data.
-- [[n-back|n-back]]
+- [[n-back|n_back]]
   - the working memory stressor that involves staring at picture stimuli.
 - [empatica_connect](https://gitlab.bucknell.edu/xp002/empatica_connect)  
   - the Android application that
