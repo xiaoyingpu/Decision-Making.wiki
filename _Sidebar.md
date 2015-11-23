@@ -4,7 +4,7 @@
     - [[flyloop | flyloop]]
     - [[n-back|n_back]]
     - [[decision-making tasks | Decision-making-tasks]]
-    - [[scripts|scripts]]
+    - [[Scripts-and-fake-data | Scripts-and-fake-data]]
 
 * __Information__
     * [[mqtt topics and states | mqtt-Topics-and-States]]
