@@ -3,7 +3,8 @@
 * __Code__
     - [[flyloop | flyloop]]
     - [[n-back|n_back]]
+    - [[scripts|scripts]]
+
 
 * [[reading | Reading]]
-* [[script|scripts]]
 * [[mqtt topics and states | mqtt-Topics-and-States]]
