@@ -13,9 +13,13 @@ It's like opening up a single reaction time into a continuous stream of rich cog
 
 MouseTracker generates mean trajectories of conditions and computes indices of spatial attraction/curvature and complexity. It also conveniently z-normalizes these (both pooling across and within conditions) for distributional analyses. It also can generate velocity and acceleration profiles of trajectories.
 
-_Validation publications_
+### _Validation publications_
 
-TBC
+- Advanced mouse-tracking analytic techniques for enhancing psychological science
+
+_Hehman, Eric, Ryan M. Stolier, and Jonathan B. Freeman. "Advanced mouse-tracking analytic techniques for enhancing psychological science." Group Processes & Intergroup Relations 18.3 (2015): 384-401._
+
+> continuous information about tentative commitments to multiple response alternatives over time
 
 ### Choices
 
