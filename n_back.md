@@ -7,7 +7,7 @@ To tweak the durations, number of the trials
 - `src.model.config.properties`
 - the whole n-back calibration process currently takes about 25 min 
 
-## Network interface
+## Communication
 
 - `network.client.MQTTNBackClient` is in use
 - under topic `n-back`
@@ -23,5 +23,6 @@ To tweak the durations, number of the trials
 
 
 
+## Design decisions
 
-## design decisions, file structures 
+Changing the timing / order of events is easy.
