@@ -14,7 +14,14 @@ Primary and secondary tasks are interleaved in the class `dm_task.util.Trial` (d
 
 See `dm_task.util.config.properties`
 
+## `Trial` design
 
+- action-driven, lots of flexibility
+- I might have written too many layers of abstractions
+    1. Trial ->
+    2. MouseTrackerFacade ->
+    3. PrimaryTaskController ->
+    4. UDPController (phew)
 
 # Primary task
 
