@@ -27,6 +27,6 @@ as if the data is streaming from the sensor. Under FlyLoop's root directory:
 ## Visualization
 
 - by Professor Peck
-- Seaborn, a python package 
-    - install in a virtualenv for the safety of your python distribution 
-- `flyloop/plotting/analyze_sensors.py`
+- Seaborn, a python vis package 
+    - install in a virtualenv for the well-being of your python distribution 
+- `flyloop/plotting/analyze_sensors.py` 
