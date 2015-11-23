@@ -12,4 +12,5 @@
     * [[IAT stimuli list | IAT]]
     * [[MT & decisions | MouseTracker-as-decision-making-task]]
     * [[n-back protocol | Notes-on-AgeLab-n-back-protocol]]
+    * [[empirical research methods | Empirical-research-method]]
     * [[bibliography | Reading]]
