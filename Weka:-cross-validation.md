@@ -5,8 +5,11 @@ Using:
 - Weka GUI
 
 
-__10-fold cross validation__
+## 10-fold cross validation
 
+weka output:
+
+```
 === Run information ===
 
 Scheme:weka.classifiers.functions.SMO -C 1.0 -L 0.001 -P 1.0E-12 -N 0 -V -1 -W 1 -K "weka.classifiers.functions.supportVector.PolyKernel -C 250007 -E 1.0"
@@ -69,3 +72,4 @@ Weighted Avg.    0.75      0.25       0.775     0.75      0.744      0.75
  a b   <-- classified as
  6 4 | a = LOW_WORKLOAD
  1 9 | b = HIGH_WORKLOAD
+```
