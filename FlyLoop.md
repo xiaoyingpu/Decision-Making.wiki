@@ -63,6 +63,11 @@ __Possible states for a Calibrator__
 -  ! isCalibrating
 
 
+### Sneaky things in the Learner
+
+- [how to output confidence level, a number between 0 to 1](https://www.evernote.com/l/ADQNW_Z4wOBObrr7UU3zbV5HWd0HobBj1ZA).
+
+
 ## Output states classified by the Learner
 
 Options:
