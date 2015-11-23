@@ -8,3 +8,4 @@ __Code__
 [[reading | Reading]]
 
 [[script|scripts]]
+[[mqtt topics and states | mqtt-Topics-and-States]]
