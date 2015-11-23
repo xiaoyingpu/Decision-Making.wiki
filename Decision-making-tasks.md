@@ -16,7 +16,7 @@ See `dm_task.util.config.properties`
 
 ## `Trial` design
 
-- action-driven, lots of flexibility
+- lots of flexibility
 - I might have written too many layers of abstractions
     1. Trial ->
     2. MouseTrackerFacade ->
@@ -25,13 +25,15 @@ See `dm_task.util.config.properties`
 
 # Primary task
 
-Components:
+Components are:
 
 - `dm_task.tracker` directory
 - MouseTracker the software
     - Runner.exe
     - `adaptive_matlab_upd.csv` contains the instructions to MouseTracker (a CSV file)
 
+
+The controller sends strings to MouseTracker (MT) so that MT will put on the specified stimulus. The decision-making data will be logged by MT; the java code does not even have to know whether the user is making the right choice or not.
 
 # Secondary task
 
