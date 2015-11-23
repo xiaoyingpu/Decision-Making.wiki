@@ -1,4 +1,4 @@
-FlyLoop is a legacy from a senior design project. It came with a good README already that explains the basics. Overall it has a data-flow design pattern, so sometimes it is cumbersome make it do certain things.
+FlyLoop is a legacy from a senior design project. It original README already explains the basics. Overall it has a data-flow design pattern, so sometimes it is cumbersome make it do certain things.
 
 
 ## Loop
