@@ -11,10 +11,17 @@ There's also an example android app for this, but,
 
 ## Fake sensor data
 
-An implementation of the DataSource can read these CSV's. toss the data onto the network so that the real DataSource can read them as if the data is streaming from the sensor. Under FlyLoop's root directory:
+An implementation of the DataSource can read these CSV's. CSVSensorDataSource 
 
-- `fake.csv`
-- `henry_1437099442124_with_states.csv`
+- `output()` the data points
+- tosses the state onto the network so that the Calibrator can read them 
+
+as if the data is streaming from the sensor. Under FlyLoop's root directory:
+
+- `fake.csv`: fake data labeled with workload
+- `henry_1437099442124_with_states.cv`: a student's data labeled with workload
+
+
 
 ## Visualization
 
