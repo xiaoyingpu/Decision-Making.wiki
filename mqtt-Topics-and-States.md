@@ -10,7 +10,7 @@ _Networks spec's really..._
 * AGG (for after calibration, controlled by the controller)
 * SKIP
 
-## topic = “E-4/TEMP” 
+## topic = “E-4/?” 
 
 ```java
     private static final String TOPIC_GSR = "E-4/GSR";
