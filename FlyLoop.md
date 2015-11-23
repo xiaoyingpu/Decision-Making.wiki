@@ -13,7 +13,7 @@ public static void main(String[] args) {
 - The main currently runs `CSVLoop`, a clear example for setting things up
 - Constructor: has option to persist raw data
 - Can either read data points + states from a CSV, or streaming data
-    - depends on if `filename` variable is `null` or not.
+    - depends on if `filename` variable is `null`
 
 
 ### Little things
