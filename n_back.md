@@ -2,10 +2,16 @@ This is a java project
 
 ## Set-up
 
-To tweak the durations, number of the trials
+
+__To tweak the durations, number of the trials__
 
 - `src.model.config.properties`
 - the whole n-back calibration process currently takes about 25 min 
+
+
+__To change stimuli__
+
+- under `src.model.images`
 
 ## Communication
 
