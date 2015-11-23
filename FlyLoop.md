@@ -1,10 +1,16 @@
-FlyLoop is a legacy from a senior design project. It came with a good README already that explains the basics.
+FlyLoop is a legacy from a senior design project. It came with a good README already that explains the basics. Overall it has a data-flow design pattern, so sometimes it is cumbersome make it do certain things.
 
 
-## Design decisions
+## My design decisions
 
 - I cleaned up the interface to 
 
+
+
+
+## Little things
+
+- `POLL_RATE` controls 
 
 ## data collection
 
