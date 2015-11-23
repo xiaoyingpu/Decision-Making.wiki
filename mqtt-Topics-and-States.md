@@ -23,7 +23,3 @@ _Networks spec's really..._
 publishData(TOPIC_ACC, timestamp + " " + avgAcc);
 ```
 
-## For a Calibrator
-
-- isCalibrating
--  ! isCalibrating
