@@ -45,20 +45,20 @@ DIGIT_HEADER = new String[]{"digit_length", "decision_id", "response"};
 
 In `CSVLoop`:
 
-For raw data from Empatica E4 & the phone.
+* For raw data from Empatica E4 & the phone.
 
 ```java
 this.csvRawOut = new CSVFileOutput("rawOut_" + time + ".csv", new String[]{"HR", "GSR", "TEMP", "STATE"});
 
 ```
 
-For Learner's output: current user state and confidence level.
+* For Learner's output: current user state and confidence level.
 
 ```java
 this.csvStateOutput = new CSVFileOutput("stateOut_" + time + ".csv", new String[]{"state", "confidence"});
 ```
 
-Learner can also dump ARFF file for the Weka GUI to analyze. 
+* Learner can also dump ARFF file for the Weka GUI to analyze. 
 
 ```java
 String modelDumpFileName = "dumped_model_" + time;
