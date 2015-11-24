@@ -5,6 +5,7 @@
     - [[n-back|n_back]]
     - [[decision-making tasks | Decision-making-tasks]]
     - [[Scripts-and-fake-data | Scripts-and-fake-data]]
+    - [[Header specs | Header-header-header]]
 
 * __Information__
     * [[cross validation | Weka:-cross-validation]]
