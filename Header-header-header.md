@@ -52,8 +52,15 @@ this.csvRawOut = new CSVFileOutput("rawOut_" + time + ".csv", new String[]{"HR",
 
 ```
 
-For Learner's output
+For Learner's output: current user state and confidence level.
 
 ```java
 this.csvStateOutput = new CSVFileOutput("stateOut_" + time + ".csv", new String[]{"state", "confidence"});
+```
+
+Learner can also dump ARFF file for the Weka GUI to analyze. 
+
+```java
+String modelDumpFileName = "dumped_model_" + time;
+this.calibrator = new NBackCalibrator(STATES, learner, null, modelDumpFileName);
 ```
