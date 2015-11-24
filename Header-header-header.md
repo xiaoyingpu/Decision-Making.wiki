@@ -14,6 +14,27 @@ String[] HEADER = new String[]{"interface", "response_#", "incorrect?", "init_ti
 
 ## `Trial`
 
-... records the digit recall parameters.
+Header: 
+
+```java
+DIGIT_HEADER = new String[]{"digit_length", "decision_id", "response"};
+```
+
+`Persistence` works as follows:
+
+```java
+    @Test
+    public void theWholeThing() {
+        for (int id = 0; id < 10; id++) {
+            this.writer.initEntry();
+            this.writer.put("HWL");
+            this.writer.put(id);
+            this.writer.put("correct");
+            this.writer.flush();
+        }
+    }
+```
+
+
 
 TODO: put the above into secondary task controller.
