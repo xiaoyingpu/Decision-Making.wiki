@@ -58,9 +58,10 @@ this.csvRawOut = new CSVFileOutput("rawOut_" + time + ".csv", new String[]{"HR",
 this.csvStateOutput = new CSVFileOutput("stateOut_" + time + ".csv", new String[]{"state", "confidence"});
 ```
 
-* Learner can also dump ARFF file for the Weka GUI to analyze. 
+* Calibrator can also dump ARFF file for the Weka GUI to analyze. 
 
 ```java
 String modelDumpFileName = "dumped_model_" + time;
+// this filename is not null
 this.calibrator = new NBackCalibrator(STATES, learner, null, modelDumpFileName);
 ```
