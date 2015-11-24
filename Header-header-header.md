@@ -5,7 +5,7 @@ Oh one could always write a regex thing later to convert them into lovely markdo
 
 ## `UDPController`
 
-Optional: MouseTracker logs responses in detail already
+This CSV is optional: MouseTracker logs responses in detail already
 
 ```java
 String[] HEADER = new String[]{"interface", "response_#", "incorrect?", "init_time", "response_time"};
