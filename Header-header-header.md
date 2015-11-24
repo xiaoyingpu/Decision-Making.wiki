@@ -43,4 +43,17 @@ DIGIT_HEADER = new String[]{"digit_length", "decision_id", "response"};
 
 # FlyLoop
 
+In `CSVLoop`:
 
+For raw data from Empatica E4 & the phone.
+
+```java
+this.csvRawOut = new CSVFileOutput("rawOut_" + time + ".csv", new String[]{"HR", "GSR", "TEMP", "STATE"});
+
+```
+
+For Learner's output
+
+```java
+this.csvStateOutput = new CSVFileOutput("stateOut_" + time + ".csv", new String[]{"state", "confidence"});
+```
