@@ -12,15 +12,8 @@ String[] HEADER = new String[]{"interface", "response_#", "incorrect?", "init_ti
 
 ```
 
+## `Trial`
 
-## `MainController`
-
-Oops this controller is never used...
-
-```java
-String[] CSV_HEADER = new String[]{"digit", "digit_length", "decision_id", "response"};
-
-```
-
+... records the digit recall parameters.
 
 TODO: put the above into secondary task controller.
