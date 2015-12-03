@@ -89,7 +89,7 @@ private final String clientId;
   - Bucknell Engineering Research Symposium
     - Poster presentation: pdf
 - Write-ups
-  - The original proposal @ google drive
+  - The original proposal in Spring 2015: [source](https://github.com/xiaoyingpu/Decision-Making/tree/master/pur-proposal) (PDF also @ google drive)
   - Hypotheses @ google drive
   - [[Schemas / headers | Header-header-header]] of data (maybe also @ google drive)
 - bibtex dump
