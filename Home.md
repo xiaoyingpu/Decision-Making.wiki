@@ -45,7 +45,7 @@ _Main Idea:_ use physiological data to classify user workload, so as to mitigate
     - primary task is to click pictures / make decisions on MouseTracker (see below)
     - secondary task is digit-recall 
   
-[__MouseTracker__](http://mousetracker.jbfreeman.net): non-opensource, free software developed by John Freeman.  
+[__MouseTracker__](http://mousetracker.jbfreeman.net): non-opensource, free software developed by John Freeman. There is a backup of the application folder [[here | MouseTracker-repo]], and explanation / justification of using it [[here | MouseTracker-as-decision-making-task]].
 
 ## Devices 
 
