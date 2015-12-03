@@ -90,11 +90,10 @@ private final String clientId;
     - Poster presentation: pdf
 - Write-ups
   - The original proposal in Spring 2015: [source](https://github.com/xiaoyingpu/Decision-Making/tree/master/pur-proposal) (PDF also @ google drive)
-  - Hypotheses @ google drive
+  - Hypotheses and ways to validate them @ google drive
   - [[Schemas / headers | Header-header-header]] of data (maybe also @ google drive)
-- bibtex dump
+- Annotated bibliography / bibtex dump
   - physiological computing overview
   - similar HCI papers
   - stress and other psychology stuff
-  - misc: mousetracker, etc.
-- Annotated bibliography dump
+  - miscellaneous: Mousetracker and more.
