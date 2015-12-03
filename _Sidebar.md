@@ -4,6 +4,7 @@
     - [[flyloop | flyloop]]
     - [[n-back|n_back]]
     - [[decision-making tasks | Decision-making-tasks]]
+    - [[mousetracker repo | MouseTracker-repo]]
     - [[Scripts-and-fake-data | Scripts-and-fake-data]]
     - [[Header specs | Header-header-header]]
 
