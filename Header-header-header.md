@@ -5,8 +5,7 @@ For those CSV's: what where how
 
 ## MouseTracker
 
-To be continued 
-
+It is possible to export a CSV file, but every CSV seems to need to be exported from the Analyzer, in a format explained [here](http://mousetracker.jbfreeman.net/help/exporting.htm).
 
 ## UDPController
 
