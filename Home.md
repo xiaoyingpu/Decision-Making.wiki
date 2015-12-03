@@ -91,7 +91,7 @@ private final String clientId;
 - Write-ups
   - The original proposal @ google drive
   - Hypotheses @ google drive
-  - Schemas @ google drive
+  - [[Schemas / headers | Header-header-header]] of data (maybe also @ google drive)
 - bibtex dump
   - physiological computing overview
   - similar HCI papers
