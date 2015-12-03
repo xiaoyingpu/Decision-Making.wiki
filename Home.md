@@ -53,6 +53,7 @@ _Main Idea:_ use physiological data to classify user workload, so as to mitigate
   - the wrist band
   - crater, USB cord, extra electrodes and the red box
   - for physiological data collection of course
+  - there exists a desktop client that can download data and sync to your account with Empatica. For some reason the app I had on my Mac has stopped working and resetting the E4 does not help either.
 - Professor Peck's Android phone
   - always turn on Wi-Fi and Bluetooth
 - [Optional] get a Windows computer
