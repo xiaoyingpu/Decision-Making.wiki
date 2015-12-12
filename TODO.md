@@ -8,9 +8,8 @@
     5. Feedback from pilot study participants: usability of the system.
 2. Run the experiment with ~20 participants (not subjects).
 3. Data analysis
+4. Write
+5. Rejoice
 
 ![data](https://github.com/xiaoyingpu/Decision-Making/blob/master/resources/e302df6a4978044762fe43e6a5893f1c.jpg).
 
-
-4. Write
-5. Rejoice
