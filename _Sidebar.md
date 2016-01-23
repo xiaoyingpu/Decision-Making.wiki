@@ -18,4 +18,4 @@
     * [[n-back protocol | Notes-on-AgeLab-n-back-protocol]]
     * [[research methods | Empirical-research-method]]
     * [[bibliography | Reading]]
-    * [[Abbreviations | Abbreviations]]
+    * [[Abbreviations and Terms| Abbreviations and Terms]]
